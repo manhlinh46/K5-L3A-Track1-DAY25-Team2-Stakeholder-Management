@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Team2 |
+| Dự án và việc AI hỗ trợ | Agent soạn nháp phản hồi email và chat cho Khối CSKH của một công ty tài chính tiêu dùng; số dư nợ, lãi, phí lấy từ CRM, tổng đài viên duyệt và bấm gửi. |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng: 20 tổng đài viên nhóm pilot. Quyết định: Giám đốc Khối CSKH (dùng chính thức); Khối Bảo mật (cấp quyền dữ liệu); Pháp chế (nội dung lãi, phí). |
+| Giai đoạn hiện tại | Chuẩn bị pilot: agent chạy trên môi trường test, dự kiến pilot 8 tuần từ 11/01/2027. |
+| Vấn đề cần xử lý tiếp | Chưa có lịch thẩm định bảo mật và chưa có hạ tầng chạy model nội bộ; chất lượng mới do kỹ sư tự chấm trên 120 ticket cũ. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
