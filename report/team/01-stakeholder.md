@@ -12,7 +12,7 @@ Phần dưới là bản text của cùng nội dung trong ảnh, để tiện �
 
 ## Ma trận ảnh hưởng – quan tâm
 
-Trục dọc: quyền quyết định hoặc khả năng chặn dự án. Trục ngang: mức độ dự án tác động lên công việc hằng ngày của họ. (+ được · − mất)
+Trục dọc: quyền quyết định hoặc khả năng chặn dự án. Trục ngang: mức độ quan tâm của stakeholder đến dự án. (+ được · − mất)
 
 | | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
@@ -32,6 +32,6 @@ Trục dọc: quyền quyết định hoặc khả năng chặn dự án. Trục
 | Trưởng nhóm tổng đài (nhóm pilot) | Quản lý chặt · thận trọng | + giảm ticket tồn đọng / − KPI nhóm tụt tuần đầu | KPI nhóm tụt khi vừa làm vừa học công cụ mới | Đề xuất GĐ giao làm người duyệt chất lượng và không tính KPI năng suất 2 tuần đầu; cùng demo nháp cho 5 tổng đài viên | 15/12 (xin quyết định) · 30/12 (demo) |
 | Tổng đài viên (người dùng) | Thông tin đầy đủ · lo ngại | + bớt gõ lại câu trả lời lặp / − sợ bị thay thế, bị đo năng suất | Bị thay thế hoặc bị dùng agent để chấm năng suất cá nhân | Nói rõ agent chỉ soạn nháp, người bấm gửi; không dùng số liệu pilot để chấm năng suất cá nhân; demo trên ticket cũ và ghi phản hồi | 30/12 |
 
-**Người cần để ý thêm:** trưởng nhóm tổng đài và tổng đài viên không chặn được dự án nhưng quyết định bản nháp có được dùng thật hay không. Vì vậy chuyên gia nghiệp vụ trong team là người của Khối CSKH (Bài 3).
+**Người cần để ý thêm:** trưởng nhóm tổng đài và tổng đài viên không chặn được dự án nhưng quyết định bản nháp có được dùng thật hay không. Vì vậy nhóm hai người cần phối hợp với chuyên gia nghiệp vụ của Khối CSKH theo lịch bán thời gian trong pilot (Bài 3); đây là đối tác nội bộ, không phải thành viên thứ ba của nhóm nộp bài.
 
 **Giả định cần xác minh:** thái độ của từng stakeholder là đánh giá của nhóm, chưa phỏng vấn trực tiếp; xác minh qua buổi gặp Bảo mật (14/12) và GĐ CSKH (15/12).

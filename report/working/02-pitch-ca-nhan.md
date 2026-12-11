@@ -6,7 +6,5 @@ Stakeholder chính của bài nhóm: Giám đốc Khối CSKH.
 
 | Thành viên | Stakeholder khác | Pitch 3 câu |
 | --- | --- | --- |
-| Bùi Mạnh Linh | Khối Bảo mật thông tin | Chúng tôi đề nghị Khối thẩm định kiến trúc agent soạn nháp CSKH: model chạy trên hạ tầng nội bộ, dữ liệu khách hàng không ra khỏi mạng công ty, số CCCD và số hợp đồng được che trước khi đưa vào model. Mọi truy vấn và bản nháp được ghi log 12 tháng, chỉ người có quyền trên ticket đó mới xem được. Chúng tôi cần lịch thẩm định trong 3 tuần tới và bộ tiêu chí của Khối ngay tuần này để làm đúng từ đầu. |
-| [điền] | [điền, ví dụ Pháp chế & Tuân thủ] | [điền] |
-| [điền] | [điền, ví dụ Trưởng nhóm tổng đài] | [điền] |
-| [điền] | [điền, ví dụ Tổng đài viên] | [điền] |
+| Bùi Mạnh Linh | Khối Bảo mật thông tin | Chúng tôi đề nghị Khối Bảo mật cùng thẩm định phương án chạy model nội bộ trước pilot, vì hiện agent mới chạy trên môi trường test và chưa có hạ tầng model nội bộ. Phương án đề xuất là che dữ liệu nhạy cảm trước khi vào model, giới hạn quyền đọc CRM và ghi log theo thời hạn Khối phê duyệt; agent chỉ soạn nháp để tổng đài viên duyệt và gửi. Xin Khối cung cấp checklist yêu cầu và xác nhận lịch thẩm định trước 14/12 để nhóm chốt phương án trước mốc pilot 11/01/2027. |
+| Vũ Đức Thắng | Khối Bảo mật thông tin | Chúng tôi đề nghị Khối Bảo mật cùng thẩm định phương án chạy model nội bộ trước pilot, vì hiện agent mới chạy trên môi trường test và chưa có hạ tầng model nội bộ. Trong thiết kế đề xuất, dữ liệu nhạy cảm sẽ được che trước khi vào model, quyền đọc CRM được giới hạn, còn việc ghi log và thời hạn lưu sẽ theo chính sách Khối phê duyệt; agent chỉ soạn nháp để tổng đài viên duyệt và gửi. Xin Khối cung cấp checklist yêu cầu và xác nhận lịch thẩm định trước 14/12 để nhóm chốt phương án, xử lý khoảng trống trước mốc pilot 11/01/2027. |

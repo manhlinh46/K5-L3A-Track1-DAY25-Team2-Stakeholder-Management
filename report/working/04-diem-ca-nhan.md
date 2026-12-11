@@ -5,7 +5,5 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
 | Bùi Mạnh Linh (Kỹ sư AI) | 3 | 2 | 4 | 4 | Bản mới lên môi trường test mỗi ngày; nghẽn ở thẩm định bảo mật |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
-| **Tổng hợp nhóm** | **3,3** (3–4) | **2,3** (2–3) | **3,8** (3–4) | **2,5** (1–4) | Lệch nhất: tốc độ ra sản phẩm |
+| Vũ Đức Thắng (Dữ liệu/chất lượng, điều phối pilot) | 3 | 3 | 4 | 3 | |
+| **Tổng hợp 2 thành viên** | **3,0** (3–3) | **2,5** (2–3) | **4,0** (4–4) | **3,5** (3–4) | Lệch lớn nhất: tiến độ và tốc độ ra sản phẩm |
